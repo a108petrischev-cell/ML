@@ -6,3 +6,8 @@ anomaly_search/data/*.csv
 
 # Local Qwen settings and temporary files.
 /.qwen/
+
+# macOS folder metadata and Office/Windows temp lock files (e.g. "~$Deck.pptx").
+.DS_Store
+*/.DS_Store
+~$*
